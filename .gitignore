@@ -1,0 +1,78 @@
+# CLAUDE.md (NEVER commit)
+CLAUDE.md
+
+# Agent session notes (prevent bloat - keep prompt files)
+agents/architect/20*.md
+agents/developer/20*.md
+agents/qa-reviewer/20*.md
+agents/qa/20*.md
+agents/researcher/20*.md
+agents/tester/20*.md
+agents/cicd/20*.md
+agents/writing-assistant/20*.md
+agents/content-editor/20*.md
+agents/content-researcher/20*.md
+agents/consolidator/20*.md
+agents/design-critique/20*.md
+agents/code-reviewer/20*.md
+
+# Keep agent prompt files (exclude YYYY-MM-DD pattern above)
+!agents/**/*.md
+
+# Dependencies (Node.js)
+node_modules/
+package-lock.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependencies (Python)
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Build output
+dist/
+dist-ssr/
+build/
+.next/
+out/
+
+# Environment variables
+.env
+.env.local
+.env.production.local
+.env.development.local
+.env.test.local
+
+# Logs
+logs/
+*.log
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Testing
+coverage/
+.nyc_output/
+htmlcov/
+.pytest_cache/
+.coverage
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
